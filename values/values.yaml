@@ -18,8 +18,8 @@ application-chart:
 
   hpa:
     enabled: true
-    minReplicas: 1
-    maxReplicas: 2
+    minReplicas: 4
+    maxReplicas: 8
     targetCPUUtilizationPercentage: 80
 
   resources:
